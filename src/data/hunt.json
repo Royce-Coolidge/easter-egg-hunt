@@ -1,0 +1,242 @@
+{
+  "teams": [
+    {
+      "id": "team_a",
+      "name": "The Ayotollahs",
+      "emoji": "🐰",
+      "color": "#f97316",
+      "pin": "7438",
+      "stops": [
+        {
+          "stopNumber": 1,
+          "locationName": "The Fountain",
+          "password": "DAFFODIL",
+          "question": "What war ended in the year Annie was born?",
+          "correctAnswer": "Vietnam War",
+          "acceptedAnswers": ["Vietnam", "Vietnam war"],
+          "riddle": "Your stranded you fools, i can see you from here! With my help, your dishes are sparkling and clear, like the water underneath me",
+          "hint": "The godmother you never had",
+          "whatsappPrompt": "Film yourselves singing the first verse of Livin' on a Prayer in your best Bon Jovi voice and send it to Rowley on WhatsApp."
+        },
+        {
+          "stopNumber": 2,
+          "locationName": "The Fairy Tree",
+          "password": "TULIP",
+          "question": "The battle of Trafalgar was a decisive navy battle between the English, led by Nelson, and the combined French and Spanish fleet led by who?",
+          "correctAnswer": "Pierre-Charles Villeneuve",
+          "acceptedAnswers": ["Pierre-Charles Villeneuve", "villeneuve"],
+          "riddle": "Make a wish and hug me type with entish power i'll give your next clue",
+          "hint": "Not on the low road...",
+          "whatsappPrompt": "Do your best impression of a chicken laying an egg and send it to Rowley on WhatsApp."
+        },
+        {
+          "stopNumber": 3,
+          "locationName": "The Wishing Tree",
+          "password": "BLUEBELL",
+          "question": "What is a trireme?",
+          "correctAnswer": "A Roman Ship",
+          "acceptedAnswers": ["ship", "roman ship", "boat", "galley"],
+          "riddle": "hold me tight as you sail down, take a half way break and look around",
+          "hint": "Look UP",
+          "whatsappPrompt": "Record your best impression of Mum and Dad and send it to Rowley."
+        },
+        {
+          "stopNumber": 4,
+          "locationName": "Mum's Rope Down",
+          "password": "COWSLIP",
+          "question": "Who was the top try scorer in this years 6 nations",
+          "correctAnswer": "Louis Bielle-Biarrey",
+          "acceptedAnswers": ["Louis Bielle-Biarrey", "bielle-biarrey", "bielle biarrey", "louis bielle biarrey"],
+          "riddle": "On the 2nd day of christmas, my true love gave to me, ....",
+          "hint": "Turtle ....",
+          "whatsappPrompt": "Record a dramatic reading of 'Humpty Dumpty' like it's a Shakespeare play and send it to Rowley."
+        },
+        {
+          "stopNumber": 5,
+          "locationName": "The Dove Cote",
+          "password": "FOXGLOVE",
+          "question": "What is the chemical symbol for gold",
+          "correctAnswer": "Au",
+          "acceptedAnswers": ["au", "AU"],
+          "riddle": "No sermon here, no pint to pour, yet life is loud behind this door. A house of straw and wire and wood, where small minds rule a neighbourhood.",
+          "hint": "Eggubation",
+          "whatsappPrompt": "Film a 30-second interpretive dance about spring and send it to Rowley."
+        },
+        {
+          "stopNumber": 6,
+          "locationName": "The Chicken Coop",
+          "password": "LUPIN",
+          "question": "Which artist was known for the hit 'Locomotion,' 'I Should Be So Lucky,' and 'Hand on Your Heart'?",
+          "correctAnswer": "Kylie Minogue",
+          "acceptedAnswers": ["kylie minogue", "minogue", "kylie", "minog"],
+          "riddle": "where the hunted holds its breath and the hunter sounds the call, where neither wins the chase but both are welcome in the hall. A beast of cunning, rust and flame, forever mid-flight, pursued by those on horseback through the fading light.",
+          "hint": "Get a copper in",
+          "whatsappPrompt": "Film a 30-second interpretive dance about spring and send it to Rowley."
+        },
+        {
+          "stopNumber": 7,
+          "locationName": "The Fox and Hounds",
+          "password": "PRIMROSE",
+          "question": "You must record a video of your whole team completing a boat race with a drink of your choice, send it to Rowley to receive the answer.",
+          "correctAnswer": "LEGEND",
+          "acceptedAnswers": ["LEGEND", "legend"],
+          "riddle": "Cast your coin, and make a wish, for the next clue is yours to seek",
+          "hint": "The wishing well is behind the church",
+          "whatsappPrompt": "Film each team member doing their best Easter bunny hop across the garden and send to Rowley."
+        },
+        {
+          "stopNumber": 8,
+          "locationName": "The Wishing Well",
+          "password": "HYACINTH",
+          "question": "Send a picture of the whole team, on their knees praying to the wishing well.",
+          "correctAnswer": "GRANTED",
+          "acceptedAnswers": ["GRANTED", "granted"],
+          "riddle": "I AM JOHN and I LIe HERE.",
+          "hint": "RIP",
+          "whatsappPrompt": "Create a 'nature documentary' narration about an Easter egg in its natural habitat and send to Rowley."
+        },
+        {
+          "stopNumber": 9,
+          "locationName": "The Church",
+          "password": "ROSE",
+          "question": "Do penguins have fur or feathers?",
+          "correctAnswer": "Feathers",
+          "acceptedAnswers": ["feathers", "feather", "feathery", "feathery penguin"],
+          "riddle": "Where love means nothing and deuce means tied, your final challenge waits inside.",
+          "hint": "Game, set, match.",
+          "whatsappPrompt": "Create a 'nature documentary' narration about an Easter egg in its natural habitat and send to Rowley."
+        },
+        {
+          "stopNumber": 10,
+          "locationName": "The Tennis Court",
+          "password": "ACE",
+          "question": "Complete the final tennis challenge! Rowley will give you instructions in person.",
+          "correctAnswer": "CHAMPION",
+          "acceptedAnswers": ["CHAMPION", "champion"],
+          "riddle": "You've completed the hunt! Well done! 🎉",
+          "hint": "You're amazing!",
+          "whatsappPrompt": "Film your team's victory celebration and send it to Rowley!"
+        }
+      ]
+    },
+    {
+      "id": "team_b",
+      "name": "MAGA",
+      "emoji": "🐥",
+      "color": "#eab308",
+      "pin": "7634",
+      "stops": [
+        {
+          "stopNumber": 1,
+          "locationName": "James Thomas Amcot Wilson 1916-1997 RIP",
+          "password": "ROSE",
+          "question": "Do penguins have fur or feathers?",
+          "correctAnswer": "Feathers",
+          "acceptedAnswers": ["feathers", "feather", "feathery", "feathery penguin"],
+          "riddle": "On the 2nd day of christmas, my true love gave to me, ....",
+          "hint": "Turtle ....",
+          "whatsappPrompt": "Create a 'nature documentary' narration about an Easter egg in its natural habitat and send to Rowley."
+        },
+        {
+          "stopNumber": 2,
+          "locationName": "The Dove Cote",
+          "password": "FOXGLOVE",
+          "question": "What is the chemical symbol for gold",
+          "correctAnswer": "Au",
+          "acceptedAnswers": ["au", "AU"],
+          "riddle": "where the hunted holds its breath and the hunter sounds the call, where neither wins the chase but both are welcome in the hall. A beast of cunning, rust and flame, forever mid-flight, pursued by those on horseback through the fading light.",
+          "hint": "Get a copper in",
+          "whatsappPrompt": "Film a 30-second interpretive dance about spring and send it to Rowley."
+        },
+        {
+          "stopNumber": 3,
+          "locationName": "The Fox and Hounds",
+          "password": "PRIMROSE",
+          "question": "You must record a video of your whole team completing a boat race with a drink of your choice, send it to Rowley to receive the answer.",
+          "correctAnswer": "LEGEND",
+          "acceptedAnswers": ["LEGEND", "legend"],
+          "riddle": "Cast your coin, and make a wish, for the next clue is yours to seek",
+          "hint": "The wishing well is behind the church",
+          "whatsappPrompt": "Film each team member doing their best Easter bunny hop across the garden and send to Rowley."
+        },
+        {
+          "stopNumber": 4,
+          "locationName": "The Wishing Well",
+          "password": "HYACINTH",
+          "question": "Send a picture of the whole team, on their knees praying to the wishing well.",
+          "correctAnswer": "GRANTED",
+          "acceptedAnswers": ["GRANTED", "granted"],
+          "riddle": "Surrounded by water on every side, on this tiny land your next clue will hide.",
+          "hint": "Cast away!",
+          "whatsappPrompt": "Create a 'nature documentary' narration about an Easter egg in its natural habitat and send to Rowley."
+        },
+        {
+          "stopNumber": 5,
+          "locationName": "The Island",
+          "password": "DAFFODIL",
+          "question": "What war ended in the year Annie was born?",
+          "correctAnswer": "Vietnam War",
+          "acceptedAnswers": ["Vietnam", "Vietnam war"],
+          "riddle": "Make a wish and hug me type with entish power i'll give your next clue",
+          "hint": "Not on the low road...",
+          "whatsappPrompt": "Film yourselves singing the first verse of Livin' on a Prayer in your best Bon Jovi voice and send it to Rowley on WhatsApp."
+        },
+        {
+          "stopNumber": 6,
+          "locationName": "The Wishing Tree",
+          "password": "BLUEBELL",
+          "question": "What is a trireme?",
+          "correctAnswer": "A Roman Ship",
+          "acceptedAnswers": ["ship", "roman ship", "boat", "galley"],
+          "riddle": "hold me tight as you sail down, take a half way break and look around",
+          "hint": "Look UP",
+          "whatsappPrompt": "Record your best impression of Mum and Dad and send it to Rowley."
+        },
+        {
+          "stopNumber": 7,
+          "locationName": "Mum's Rope Down",
+          "password": "COWSLIP",
+          "question": "Who was the top try scorer in this years 6 nations",
+          "correctAnswer": "Louis Bielle-Biarrey",
+          "acceptedAnswers": ["Louis Bielle-Biarrey", "bielle-biarrey", "bielle biarrey", "louis bielle biarrey"],
+          "riddle": "Your stranded you fools, i can see you from here! With my help, your dishes are sparkling and clear, like the water underneath me",
+          "hint": "The godmother you never had",
+          "whatsappPrompt": "Record a dramatic reading of 'Humpty Dumpty' like it's a Shakespeare play and send it to Rowley."
+        },
+        {
+          "stopNumber": 8,
+          "locationName": "The Fairy Tree",
+          "password": "TULIP",
+          "question": "The battle of Trafalgar was a decisive navy battle between the English, led by Nelson, and the combined French and Spanish fleet led by who?",
+          "correctAnswer": "Pierre-Charles Villeneuve",
+          "acceptedAnswers": ["Pierre-Charles Villeneuve", "villeneuve"],
+          "riddle": "No sermon here, no pint to pour, yet life is loud behind this door. A house of straw and wire and wood, where small minds rule a neighbourhood.",
+          "hint": "Eggubation",
+          "whatsappPrompt": "Do your best impression of a chicken laying an egg and send it to Rowley on WhatsApp."
+        },
+        {
+          "stopNumber": 9,
+          "locationName": "The Chicken Coop",
+          "password": "LUPIN",
+          "question": "Which artist was known for the hit 'Locomotion,' 'I Should Be So Lucky,' and 'Hand on Your Heart'?",
+          "correctAnswer": "Kylie Minogue",
+          "acceptedAnswers": ["kylie minogue", "minogue", "kylie", "minog"],
+          "riddle": "Where love means nothing and deuce means tied, your final challenge waits inside.",
+          "hint": "Game, set, match.",
+          "whatsappPrompt": "Film a 30-second interpretive dance about spring and send it to Rowley."
+        },
+        {
+          "stopNumber": 10,
+          "locationName": "The Tennis Court",
+          "password": "ACE",
+          "question": "Complete the final tennis challenge! Rowley will give you instructions in person.",
+          "correctAnswer": "CHAMPION",
+          "acceptedAnswers": ["CHAMPION", "champion"],
+          "riddle": "You've completed the hunt! Well done! 🎉",
+          "hint": "You're amazing!",
+          "whatsappPrompt": "Film your team's victory celebration and send it to Rowley!"
+        }
+      ]
+    }
+  ]
+}
